@@ -1,0 +1,164 @@
+/* Body Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('shape.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+    min-height: 100vh; 
+  }
+  
+header {
+  background-color: #f6f8fb;
+  color: rgb(3, 0, 0);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.logo {
+  width: 150px;
+  margin-right: 150px;
+}
+
+.nav-links button {
+  background-color: white;
+  color: #0077b6;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.nav-links button:hover {
+  background-color: #023e8a;
+  color: white;
+}
+
+.calculation-container {
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 600px;
+  margin: auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #0077b6;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+select#unit {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #0077b6;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: white;
+  color: #333;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.calculate-btn,
+.back-btn {
+  padding: 10px 20px;       
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.result {
+  margin-top: 25px;
+  padding: 15px;
+  background-color: #e0f7ff;
+  border: 1px solid #0077b6;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+/* ========== Area Page ========== */
+.area-page .calculate-btn {
+  background-color: #058feb;
+  color: white;
+  border: 2px solid #a6b7aa;
+}
+
+.area-page .calculate-btn:hover {
+  background-color: #1d94b5;
+}
+
+.area-page .back-btn {
+  background-color: #0ea5dc;
+  color: #e9f1eb;
+  border: 2px solid #0eb7d4;
+}
+
+.area-page .back-btn:hover {
+  background-color: #0dc4e5;
+}
+
+/* ========== Volume Page ========== */
+.volume-page .calculate-btn {
+  background-color: #10a1e4;
+  color: white;
+  border: 2px solid #e4d1c7;
+}
+
+.volume-page .calculate-btn:hover {
+  background-color: #69b1d2;
+}
+
+.volume-page .back-btn {
+  background-color: #0ba1e1;
+  color: #f4e9e0;
+  border: 2px solid #e5dbc8;
+}
+
+.volume-page .back-btn:hover {
+  background-color: #49d5fc;
+}
+
+/* ========== Perimeter Page ========== */
+.perimeter-page .calculate-btn {
+  background-color: #0a89de;
+  color: white;
+  border: 2px solid #bdc6c5;
+}
+
+.perimeter-page .calculate-btn:hover {
+  background-color: #40ade8;
+}
+
+.perimeter-page .back-btn {
+  background-color: #28b6dd;
+  color: #fcfcff;
+  border: 2px solid #cdcad0;
+}
+
+.perimeter-page .back-btn:hover {
+  background-color: #1e96db;
+}

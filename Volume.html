@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Volume Calculator - Shape Calc</title>
+  <link rel="stylesheet" href="file.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="volume-page">
+  <header>
+    <div class="logo-container">
+      <img src="shape.png" alt="Shape Logo" class="logo">
+    </div>
+    <div class="header-title">
+      <h1>Shape Calc</h1>
+    </div>
+    <nav class="nav-links">
+      <button onclick="window.location.href='index.html'">Home</button>
+      <button onclick="window.location.href='area.html'">Area</button>
+      <button onclick="window.location.href='volume.html'">Volume</button>
+      <button onclick="window.location.href='perimeter.html'">Perimeter</button>
+    </nav>
+  </header>
+
+  <div class="calculation-container">
+    <h1><b>Volume Calculator</b></h1>
+    <label for="shape">Select a shape from the list and provide the required information:</label>
+    <select id="shape" onchange="showInputs('volume')">
+      <option value="">Choose a shape</option>
+      <option value="cube">Cube</option>
+    </select>
+
+    <div class="inputs" id="inputFields"></div>
+
+    <label for="unit">Select unit:</label>
+    <select id="unit">
+      <option value="cm">Centimeters (cm)</option>
+      <option value="m">Meters (m)</option>
+      <option value="mm">Millimeters (mm)</option>
+    </select>
+
+    <div class="button-container">
+      <button class="calculate-btn" onclick="calculateVolume()">Calculate</button>
+      <button class="back-btn" onclick="window.location.href='index.html'">Back</button>
+    </div>
+
+    <div class="result" id="result"></div>
+    
+  </div>
+</body>
+</html>

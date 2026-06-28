@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shape Calc - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="shape.png" alt="Shape Logo" class="logo">
+    </div>
+    <div class="header-title">
+      <h1>Shape Calc</h1>
+    </div>
+    <nav class="nav-links">
+      <button onclick="window.location.href='index.html'">Home</button>
+      <button onclick="window.location.href='area.html'">Area</button>
+      <button onclick="window.location.href='volume.html'">Volume</button>
+      <button onclick="window.location.href='perimeter.html'">Perimeter</button>
+    </nav>
+  </header>
+  <div class="container no-background">
+  
+    <div class="circle-image"></div>
+  
+    <h1 class="left-heading"><b>Welcome To Shape Calc</b></h1>
+    <p class="left-paragraph">
+      This website is designed for geometric calculations and offers users a convenient and interactive platform to 
+      compute various properties of geometric shapes, including area, perimeter, and volume. By simply selecting a shape and 
+      entering the necessary dimensions, users can instantly receive accurate results without the need for manual calculations
+      or memorizing complex formulas. This makes it an ideal tool for students, educators, and professionals who
+      need quick and reliable geometric solutions.</p>
+
+    <button onclick="window.location.href='area.html'" class="start-button">Start Calculation</button>
+<div class="calc-buttons">
+  <button onclick="window.location.href='area.html'">Area</button>
+  <button onclick="window.location.href='volume.html'">Volume</button>
+  <button onclick="window.location.href='perimeter.html'">Perimeter</button>
+</div>
+
+    <div class="vision-mission-wrapper">
+      <h2 class="section-title">🌟 Vision & 🎯 Mission</h2>
+    
+      <div class="vision-mission-container">
+        <div class="vision-box">
+          <span class="emoji-bg">💡</span>
+          <h3>Vision</h3>
+          <p><b> To become the leading platform for fast and simple geometric shape calculations for learners and professionals.</b>
+          </p>
+        </div>
+
+        <div class="mission-box">
+          <span class="emoji-bg">🚀</span>
+          <h3>Mission</h3>
+          <p><b>To simplify geometry by providing accurate, interactive tools that help users calculate area, perimeter, 
+            and volume quickly and easily.</b></p>
+        </div>
+      </div>
+    </div>
+    
+    <div class="developer-wrapper">
+      <div class="developer-info">
+        <h2><b>About the Developer</b></h2>
+        <p>
+          My name is <strong>Aya Mohtady Mahmoud</strong>, and I am a Computer Science student at the Arab Open University.
+          I created this website to make solving geometry problems easier and more efficient for everyone.
+          Whether you're a student, teacher, or just someone working with shapes, this platform helps you quickly calculate
+          areas, perimeters, and volumes without the hassle of manual math or memorizing formulas.</p>
+      </div>
+      <div class="developer-image"></div>
+    </div>
+
+<section class="contact-section" id="contact">
+  <h2><b> Contact Us 📞</b></h2>
+  <p>If you have any questions, feel free to reach out through the form or directly using the info below:</p>
+  <form class="contact-form" onsubmit="showThankYouMessage(event)">
+    <input type="fullname" placeholder="Enter your full name" required />
+    <input type="email" placeholder="Enter your email" required />
+    <textarea placeholder="send massage" rows="4" required></textarea>
+    <button type="submit">submit</button>
+  </form>
+  <p id="thank-you-message" class="thank-you" style="display: none;"> Thank you for your feedback! </p>
+</section>
+  </div>
+  <script>
+    function showThankYouMessage(event) {
+      event.preventDefault();
+      document.querySelector('.contact-form').reset(); 
+      document.getElementById('thank-you-message').style.display = 'block'; 
+       }
+  </script>
+  <div class="footer-contact">
+    <p>📱 Phone: <span class="blue-text">+20 01271984314</span></p>
+    <p>📧 Email: <a href="mailto:ayamohtady8@yahoo.com">ayamohtady8@yahoo.com</a></p>
+  </div>
+</body>
+</html>
+
+
